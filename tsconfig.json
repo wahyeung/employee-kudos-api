@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "CommonJS",
+    "rootDir": "src",
+    "outDir": "dist",
+
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+
+    // ——— personal preferences ———
+    "noImplicitReturns": true,           // force explicit return in all branches
+    "noFallthroughCasesInSwitch": true,  // prevent accidental fallthrough
+    "noUncheckedIndexedAccess": true,    // safer array/dict access returns T | undefined
+    "useUnknownInCatchVariables": true,  // catch (e) is unknown by default
+
+    // DX
+    "sourceMap": true
+  },
+  "include": ["src"]
+}
